@@ -1,0 +1,56 @@
+## PERTINENT INFORMATION GATHERING DOCUMENT
+# TABLE 1:INFORMATION COLLECTED BY VARIOUS SOURCES
+|SL.NO|COMPONENTS OR PARTS USED ELECTRICAL OR MECHANICAL|MECHANISM/WORKING PRINCIPLE IDENTIFIED|                  |
+|-----|-------------------------------------------------|--------------------------------------|------------------|
+|1|PRINTED CIRCUIT BOARD|CLAW MACHINE GANTRY ASSEMBLIES TYPICALLY CONSIST OF TWO MAIN MOVING  CARRIAGES THE FIRST CONTROLS THE MOVEMENT ALONG THE FORWARD AND BACKWARD AXIS.THIS IS THE LONG MOVING SET OF RAILS.ON THESE RAILS THE MOTORS FOR SIDEWAYS MOVEMENT,ALONGSIDE THE MOTOR AND THE PULLEYS FOR THE CLAW ON THE Y-AXIS.THESE GANTRIES ALSO CONTAIN A SERIES OF SMALL ELECTRONIC SWITCHES,WHICH ARE RESPONSIBLE FOR LETTING THE MAIN PCB KNOW WHEN THE CARRIAGES HAVE REACHED THEIR LIMITS OF MOVEMENT,AS WELL AS WHEN THE CLAW IS AT THE TOP OR BOTTOM|https://www.vox.conmachines.rigged          |
+|2|POWER SUPPLY|   |    |
+|3|CURRENCY DETECTOR|    |    |
+|4|CREDIT/TIMER DISPLAY|    |    |
+|5|JOYSTICK|    |     |
+|6|WIRING HARNESS|    |    |
+|7|GANTRY ASSEMBLY|    |    |
+|8|COIL AND CLAW ASSEMBLY|    |    |   
+
+
+#IMAGES WITH THEIR LINKS
+
+|IMAGE|         |
+|-----|---------|
+|![]
+(https://i.pinimg.com/originals/bd/1e/ed/bd1eeb0b505e7d33556eb07b9b740b83.png)|https://i.pinimg.com/originals/bd/1e/ed/bd1eeb0b505e7d33556eb07b9b740b83.png|
+|![]
+(https://upload.wikimedia.org/wikipedia/en/0/0a/Snorkelling_with_the_swollen_purple_head.JPG)|(https://upload.wikimedia.org/wikipedia/en/0/0a/Snorkelling_with_the_swollen_purple_head.JPG)|
+|![]
+(https://thesmartlocal.com/wp-content/uploads/2019/01/images_easyblog_articles_7445_image18.jpg)|(https://thesmartlocal.com/wp-content/uploads/2019/01/images_easyblog_articles_7445_image18.jpg)|
+|![]
+(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS19zVEhe-FIscTMKoe8ybWybDJjsrIjhDd4Q&usqp=CAU)|(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS19zVEhe-FIscTMKoe8ybWybDJjsrIjhDd4Q&usqp=CAU)|
+
+
+REFERENCES
+|SL.NO|BOOK/JOURNAL NAME|AUTHOR NAME|YEAR OF PUBLICATION|EDITION|PUBLISHER|PAGES|             |
+|-----|-----------------|-----------|-------------------|-------|---------|-----|-------------|
+|1|CLAW MACHINE CRANE GAME KIDS RETRO GAMING ACRADE|JANE NEAL|13 JAN 2021|------|INDEPENDENTLY PUBLISHED|114|
+|2|SANTA CLAW KIDS CHRISTMAS CLAW MACHINE CRANE GAME|PAOLO SUBSIDA|16 NOV 2020|------|INDEPENDENTLY PUBLISHED|114|
+|3|RETRO ARCADE CRANE GAME BLANK LINED JOURNAL|------|24 MAY 2019|------|LIGHTNING DREAM GAMING|122|
+|4|ELECTRIC CLAW|MICHAEL DAHL|3 NOV 2016|------|RAINTREE PUBLISHERS|40|
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
